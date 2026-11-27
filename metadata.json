@@ -1,0 +1,6 @@
+{
+  "name": "TuneRoom",
+  "description": "Synchronized listening rooms where friends hear the exact same beat together in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
